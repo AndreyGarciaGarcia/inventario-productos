@@ -1,0 +1,25 @@
+{
+  "name": "inventario-productos",
+  "version": "1.0.0",
+  "description": "Aplicacion full-stack para gestionar productos con Node.js, Express, SQLite y JavaScript vanilla.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "echo \"No hay tests configurados\" && exit 0"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "sqlite",
+    "crud",
+    "javascript"
+  ],
+  "author": "Andrey Garcia",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "sqlite3": "^6.0.1"
+  }
+}

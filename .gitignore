@@ -1,0 +1,12 @@
+node_modules/
+*.db
+*.sqlite
+*.sqlite3
+.env
+.DS_Store
+Thumbs.db
+npm-debug.log*
+server-test.log
+smoke.log
+.idea/
+.vscode/
