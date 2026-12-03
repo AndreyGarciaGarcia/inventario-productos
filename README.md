@@ -74,6 +74,14 @@ http://localhost:3000
 }
 ```
 
+## Despliegue
+
+El repo incluye `render.yaml` para desplegarlo en Render.
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/AndreyGarciaGarcia/inventario-productos)
+
+> Nota: en el plan gratuito de Render, SQLite se reinicia si el servicio se redeploya o entra en suspensión. Para una demo persistente haría falta disco persistente o una base de datos externa.
+
 ## Notas
 
 - La base de datos se crea automáticamente al iniciar el servidor (`productos_limpio.db`).
