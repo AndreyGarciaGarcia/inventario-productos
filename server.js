@@ -1,7 +1,7 @@
 const app = require('./app');
 const db = require('./config/db');
 
-const PUERTO = process.env.PUERTO || 3000;
+const PUERTO = process.env.PORT || process.env.PUERTO || 3000;
 
 db.serialize(() => {
   db.run(`
